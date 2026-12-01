@@ -14,6 +14,19 @@
     background-color: #0b0e17;
     color: #f1f5f9;
   }
+
+  /* Forms outside the dark workspace (including modals) use light surfaces. */
+  input,
+  select,
+  textarea {
+    color: #1f2937;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #6b7280;
+    opacity: 1;
+  }
 }
 
 @layer utilities {
