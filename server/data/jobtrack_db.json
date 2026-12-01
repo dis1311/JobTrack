@@ -1,0 +1,795 @@
+{
+  "jobs": [
+    {
+      "_id": "job-1",
+      "title": "Frontend Engineer (React)",
+      "company": "Razorpay",
+      "companyWebsite": "https://razorpay.com",
+      "location": "Bengaluru, India (Hybrid)",
+      "type": "Full-time",
+      "platform": "LinkedIn",
+      "status": "Interview",
+      "salary": "₹14,00,000 - ₹18,00,000 / yr",
+      "appliedDate": "2026-11-17T05:46:12.717Z",
+      "deadline": "2026-12-11T05:46:12.720Z",
+      "jobUrl": "https://www.linkedin.com/jobs/view/razorpay-frontend",
+      "description": "Looking for a passionate React developer with solid TypeScript, Redux, and Tailwind CSS knowledge. Experience with payment UI or high-traffic fintech web apps is a plus.",
+      "resumeVersion": "React_Frontend_v2.pdf",
+      "tags": [
+        "#Fintech",
+        "#Frontend",
+        "#Hybrid"
+      ],
+      "portfolioUrl": "https://github.com/developer/portfolio",
+      "coverLetter": "Dear Razorpay Hiring Team, I am thrilled to apply for the Frontend React Engineer role. Having built multiple scalable fintech components...",
+      "contactPerson": {
+        "name": "Aditi Sharma",
+        "email": "aditi.sharma@razorpay.com",
+        "phone": "+91 98765 43210",
+        "role": "Technical Talent Partner"
+      },
+      "notes": "Cleared technical round 1 on React hooks & performance. Round 2 is System Design on Google Meet.",
+      "priority": "High",
+      "followUpDate": "2026-12-03T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-17T05:46:12.720Z",
+          "note": "Applied via LinkedIn Easy Apply"
+        },
+        {
+          "status": "In Review",
+          "date": "2026-11-21T05:46:12.720Z",
+          "note": "HR reached out for preliminary phone screening"
+        },
+        {
+          "status": "Interview",
+          "date": "2026-11-26T05:46:12.720Z",
+          "note": "Technical Round 1 completed with positive feedback"
+        }
+      ]
+    },
+    {
+      "_id": "job-2",
+      "title": "Graduate Software Engineer",
+      "company": "CRED",
+      "companyWebsite": "https://cred.club",
+      "location": "Bengaluru, India",
+      "type": "Full-time",
+      "platform": "Referral",
+      "status": "Offer",
+      "salary": "₹16,50,000 / yr + ESOPs",
+      "appliedDate": "2026-11-06T05:46:12.720Z",
+      "deadline": "2026-12-06T05:46:12.720Z",
+      "jobUrl": "https://cred.club/careers",
+      "description": "Entry-level software engineer to build scalable microservices and delightful mobile-first web products.",
+      "resumeVersion": "FullStack_Node_React_v3.pdf",
+      "tags": [
+        "#NewGrad",
+        "#FullStack",
+        "#Unicorn"
+      ],
+      "portfolioUrl": "https://github.com/developer/cred-clone",
+      "coverLetter": "Passionate about building highly aesthetic and reliable systems...",
+      "contactPerson": {
+        "name": "Karan Mehra",
+        "email": "karan.m@cred.club",
+        "phone": "+91 99887 76655",
+        "role": "Staff Engineer & Hiring Manager"
+      },
+      "notes": "Received official offer letter! Need to review terms before joining date.",
+      "priority": "High",
+      "followUpDate": "2026-12-04T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-06T05:46:12.720Z",
+          "note": "Referred by college alumni"
+        },
+        {
+          "status": "In Review",
+          "date": "2026-11-11T05:46:12.720Z",
+          "note": "Online coding test passed 100%"
+        },
+        {
+          "status": "Interview",
+          "date": "2026-11-19T05:46:12.720Z",
+          "note": "Technical + Founder culture rounds cleared"
+        },
+        {
+          "status": "Offer",
+          "date": "2026-11-29T05:46:12.720Z",
+          "note": "Offer received! Acceptance deadline next week"
+        }
+      ]
+    },
+    {
+      "_id": "job-3",
+      "title": "Associate Software Developer (Freshers)",
+      "company": "Infosys",
+      "companyWebsite": "https://www.infosys.com",
+      "location": "Hyderabad / Pune / Bangalore",
+      "type": "Full-time",
+      "platform": "Naukri",
+      "status": "In Review",
+      "salary": "₹4,50,000 - ₹6,50,000 / yr",
+      "appliedDate": "2026-11-23T05:46:12.720Z",
+      "deadline": "2026-12-16T05:46:12.720Z",
+      "jobUrl": "https://www.naukri.com/job-listings-infosys-specialist-programmer",
+      "description": "InfyTQ / Specialist Programmer role for freshers. Good proficiency in Java/Python/Node.js and SQL.",
+      "resumeVersion": "Fresher_General_Resume.pdf",
+      "contactPerson": {
+        "name": "Campus Recruitment Team",
+        "email": "freshers@infosys.com",
+        "phone": "",
+        "role": "Talent Acquisition"
+      },
+      "notes": "Application submitted via Naukri. Online aptitude & coding assessment link expected this week.",
+      "priority": "Medium",
+      "followUpDate": "2026-12-05T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-23T05:46:12.720Z",
+          "note": "Applied on Naukri.com"
+        },
+        {
+          "status": "In Review",
+          "date": "2026-11-28T05:46:12.720Z",
+          "note": "Resume shortlisted for Online Assessment"
+        }
+      ]
+    },
+    {
+      "_id": "job-4",
+      "title": "Full Stack Web Developer Intern",
+      "company": "Swiggy",
+      "companyWebsite": "https://www.swiggy.com",
+      "location": "Remote (India)",
+      "type": "Internship",
+      "platform": "Indeed",
+      "status": "Interview",
+      "salary": "₹40,000 / month stipend",
+      "appliedDate": "2026-11-19T05:46:12.720Z",
+      "deadline": "2026-12-08T05:46:12.720Z",
+      "jobUrl": "https://in.indeed.com/viewjob?jk=swiggy-intern",
+      "description": "6 months internship for React.js and Node.js. Build internal tooling and partner portals.",
+      "resumeVersion": "FullStack_Node_React_v3.pdf",
+      "tags": [
+        "#NewGrad",
+        "#FullStack",
+        "#Unicorn"
+      ],
+      "portfolioUrl": "https://github.com/developer/cred-clone",
+      "coverLetter": "Passionate about building highly aesthetic and reliable systems...",
+      "contactPerson": {
+        "name": "Pooja Verma",
+        "email": "pooja.v@swiggy.in",
+        "phone": "+91 91234 56789",
+        "role": "HR Executive"
+      },
+      "notes": "Hiring manager interview scheduled for tomorrow afternoon on MS Teams.",
+      "priority": "High",
+      "followUpDate": "2026-12-02T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-19T05:46:12.720Z",
+          "note": "Applied via Indeed"
+        },
+        {
+          "status": "Interview",
+          "date": "2026-11-27T05:46:12.720Z",
+          "note": "Round 1 live coding cleared"
+        }
+      ]
+    },
+    {
+      "_id": "job-5",
+      "title": "Software Development Engineer 1 (SDE-1)",
+      "company": "Amazon",
+      "companyWebsite": "https://amazon.jobs",
+      "location": "Hyderabad, India",
+      "type": "Full-time",
+      "platform": "Company Website",
+      "status": "Applied",
+      "salary": "₹22,00,000 - ₹28,00,000 / yr",
+      "appliedDate": "2026-11-27T05:46:12.720Z",
+      "deadline": "2026-12-21T05:46:12.720Z",
+      "jobUrl": "https://amazon.jobs/en/jobs/2591823/software-development-engineer",
+      "description": "Work on Amazon Core Services. Strong fundamentals in DSA, OOPS, and System Design basics.",
+      "resumeVersion": "FullStack_Node_React_v3.pdf",
+      "tags": [
+        "#NewGrad",
+        "#FullStack",
+        "#Unicorn"
+      ],
+      "portfolioUrl": "https://github.com/developer/cred-clone",
+      "coverLetter": "Passionate about building highly aesthetic and reliable systems...",
+      "contactPerson": {
+        "name": "Amazon University Talent",
+        "email": "university-hiring@amazon.com",
+        "phone": "",
+        "role": "Recruiter"
+      },
+      "notes": "Applied directly on Amazon Jobs portal. Sent LinkedIn connection request to recruiter.",
+      "priority": "High",
+      "followUpDate": "2026-12-07T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-27T05:46:12.720Z",
+          "note": "Submitted application on Amazon Jobs portal"
+        }
+      ]
+    },
+    {
+      "_id": "job-6",
+      "title": "React.js Developer",
+      "company": "Zomato",
+      "companyWebsite": "https://www.zomato.com",
+      "location": "Gurgaon, India (On-site)",
+      "type": "Full-time",
+      "platform": "LinkedIn",
+      "status": "Rejected",
+      "salary": "₹12,00,000 / yr",
+      "appliedDate": "2026-11-01T05:46:12.720Z",
+      "jobUrl": "https://www.linkedin.com/jobs/view/zomato-react",
+      "description": "Looking for 1+ years experience in Next.js, state management, and SSR.",
+      "resumeVersion": "React_Frontend_v2.pdf",
+      "tags": [
+        "#Fintech",
+        "#Frontend",
+        "#Hybrid"
+      ],
+      "portfolioUrl": "https://github.com/developer/portfolio",
+      "coverLetter": "Dear Razorpay Hiring Team, I am thrilled to apply for the Frontend React Engineer role. Having built multiple scalable fintech components...",
+      "contactPerson": {
+        "name": "Rohan Gupta",
+        "email": "rohan.g@zomato.com",
+        "phone": "",
+        "role": "Tech Recruiter"
+      },
+      "notes": "Required 2+ years of production Next.js experience. Reapply in 6 months.",
+      "priority": "Low",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-01T05:46:12.720Z",
+          "note": "Applied on LinkedIn"
+        },
+        {
+          "status": "Rejected",
+          "date": "2026-11-16T05:46:12.720Z",
+          "note": "Automated rejection email: role filled with senior candidate"
+        }
+      ]
+    },
+    {
+      "_id": "job-7",
+      "title": "Junior Backend Engineer (Node.js)",
+      "company": "Postman",
+      "companyWebsite": "https://www.postman.com",
+      "location": "Bengaluru / Remote",
+      "type": "Full-time",
+      "platform": "Wellfound",
+      "status": "Wishlist",
+      "salary": "₹15,00,000 / yr",
+      "appliedDate": "2026-12-01T05:46:12.720Z",
+      "deadline": "2026-12-13T05:46:12.720Z",
+      "jobUrl": "https://wellfound.com/jobs/postman-backend-eng",
+      "description": "Help build the world largest API collaboration platform. API design, Express/Fastify, PostgreSQL, Redis.",
+      "resumeVersion": "FullStack_Node_React_v3.pdf",
+      "tags": [
+        "#NewGrad",
+        "#FullStack",
+        "#Unicorn"
+      ],
+      "portfolioUrl": "https://github.com/developer/cred-clone",
+      "coverLetter": "Passionate about building highly aesthetic and reliable systems...",
+      "contactPerson": {
+        "name": "Vikram Joshi",
+        "email": "vikram.j@postman.com",
+        "phone": "",
+        "role": "Engineering Lead"
+      },
+      "notes": "Need to tailor resume for API design and open-source contributions before hitting submit.",
+      "priority": "Medium",
+      "history": [
+        {
+          "status": "Wishlist",
+          "date": "2026-12-01T05:46:12.720Z",
+          "note": "Saved to wishlist for application submission"
+        }
+      ]
+    },
+    {
+      "_id": "job-8",
+      "title": "Software Engineer - New Grad",
+      "company": "Microsoft",
+      "companyWebsite": "https://careers.microsoft.com",
+      "location": "Hyderabad / Noida",
+      "type": "Full-time",
+      "platform": "Company Website",
+      "status": "Interview",
+      "salary": "₹18,00,000 - ₹24,00,000 / yr",
+      "appliedDate": "2026-11-13T05:46:12.720Z",
+      "deadline": "2026-12-09T05:46:12.720Z",
+      "jobUrl": "https://careers.microsoft.com/us/en/job/1749102",
+      "description": "Work across Microsoft 365, Azure, or Developer Division. Great problem-solving skills.",
+      "resumeVersion": "FullStack_Node_React_v3.pdf",
+      "tags": [
+        "#NewGrad",
+        "#FullStack",
+        "#Unicorn"
+      ],
+      "portfolioUrl": "https://github.com/developer/cred-clone",
+      "coverLetter": "Passionate about building highly aesthetic and reliable systems...",
+      "contactPerson": {
+        "name": "Sneha Roy",
+        "email": "snehahr@microsoft.com",
+        "phone": "",
+        "role": "University Recruiter"
+      },
+      "notes": "Passed Codility assessment (100%). Final round scheduled on Microsoft Teams.",
+      "priority": "High",
+      "followUpDate": "2026-12-03T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-13T05:46:12.720Z",
+          "note": "Applied on Microsoft careers"
+        },
+        {
+          "status": "In Review",
+          "date": "2026-11-19T05:46:12.720Z",
+          "note": "Codility test invitation received and completed"
+        },
+        {
+          "status": "Interview",
+          "date": "2026-11-28T05:46:12.720Z",
+          "note": "Invited for virtual interview loop"
+        }
+      ]
+    },
+    {
+      "_id": "job-9",
+      "title": "UI/UX & Frontend Developer",
+      "company": "CleverTap",
+      "companyWebsite": "https://clevertap.com",
+      "location": "Mumbai (Hybrid)",
+      "type": "Full-time",
+      "platform": "Naukri",
+      "status": "Applied",
+      "salary": "₹9,00,000 - ₹12,00,000 / yr",
+      "appliedDate": "2026-11-25T05:46:12.720Z",
+      "deadline": "2026-12-15T05:46:12.720Z",
+      "jobUrl": "https://www.naukri.com/job-listings-clevertap-frontend",
+      "description": "Build rich analytics dashboards with React and SVG/Canvas charting libraries.",
+      "resumeVersion": "React_Frontend_v2.pdf",
+      "tags": [
+        "#Fintech",
+        "#Frontend",
+        "#Hybrid"
+      ],
+      "portfolioUrl": "https://github.com/developer/portfolio",
+      "coverLetter": "Dear Razorpay Hiring Team, I am thrilled to apply for the Frontend React Engineer role. Having built multiple scalable fintech components...",
+      "contactPerson": {
+        "name": "Priyanka Sen",
+        "email": "",
+        "phone": "",
+        "role": "HR Specialist"
+      },
+      "notes": "Applied through Naukri recruiter alert.",
+      "priority": "Medium",
+      "followUpDate": "2026-12-06T05:46:12.720Z",
+      "followUpStatus": "Pending",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-25T05:46:12.720Z",
+          "note": "Submitted via Naukri"
+        }
+      ]
+    },
+    {
+      "_id": "job-10",
+      "title": "Systems & Cloud Intern",
+      "company": "Tata Consultancy Services (TCS)",
+      "companyWebsite": "https://www.tcs.com",
+      "location": "Pune / Mumbai",
+      "type": "Internship",
+      "platform": "Company Website",
+      "status": "Applied",
+      "salary": "₹3,50,000 - ₹7,00,000 / yr (Ninja/Digital)",
+      "appliedDate": "2026-11-22T05:46:12.720Z",
+      "deadline": "2026-12-19T05:46:12.720Z",
+      "jobUrl": "https://www.tcs.com/careers/india/entry-level-hiring",
+      "description": "TCS NQT national qualifier test for engineering freshers across India.",
+      "resumeVersion": "Fresher_General_Resume.pdf",
+      "contactPerson": {
+        "name": "TCS iON Support",
+        "email": "support@tcsion.com",
+        "phone": "",
+        "role": "Test Administrator"
+      },
+      "notes": "TCS NQT registration confirmed. Exam slot booked.",
+      "priority": "Low",
+      "history": [
+        {
+          "status": "Applied",
+          "date": "2026-11-22T05:46:12.720Z",
+          "note": "Registered on TCS NextStep portal"
+        }
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "_id": "comp-1",
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "location": "Bengaluru, Karnataka",
+      "industry": "Fintech & Payments",
+      "careersUrl": "https://razorpay.com/jobs",
+      "rating": 5,
+      "notes": "Top tier Indian fintech unicorn. Great engineering culture and high bar for frontend.",
+      "hrContact": {
+        "name": "Aditi Sharma",
+        "email": "aditi.sharma@razorpay.com",
+        "phone": "+91 98765 43210"
+      }
+    },
+    {
+      "_id": "comp-2",
+      "name": "CRED",
+      "website": "https://cred.club",
+      "location": "Bengaluru, Karnataka",
+      "industry": "Fintech & Consumer Tech",
+      "careersUrl": "https://cred.club/careers",
+      "rating": 5,
+      "notes": "Known for world-class design aesthetics, micro-interactions, and lucrative compensation.",
+      "hrContact": {
+        "name": "Karan Mehra",
+        "email": "karan.m@cred.club",
+        "phone": "+91 99887 76655"
+      }
+    },
+    {
+      "_id": "comp-3",
+      "name": "Infosys",
+      "website": "https://www.infosys.com",
+      "location": "Bengaluru / Pune / Hyderabad",
+      "industry": "IT Services & Consulting",
+      "careersUrl": "https://www.infosys.com/careers",
+      "rating": 4,
+      "notes": "Huge mass recruiter with Specialist Programmer roles offering accelerated career track.",
+      "hrContact": {
+        "name": "Campus Recruitment Team",
+        "email": "freshers@infosys.com",
+        "phone": ""
+      }
+    },
+    {
+      "_id": "comp-4",
+      "name": "Swiggy",
+      "website": "https://www.swiggy.com",
+      "location": "Bengaluru, Karnataka / Remote",
+      "industry": "E-commerce & Quick Commerce",
+      "careersUrl": "https://careers.swiggy.com",
+      "rating": 5,
+      "notes": "Hyperlocal delivery & Instamart scale. Fast-paced engineering environment.",
+      "hrContact": {
+        "name": "Pooja Verma",
+        "email": "pooja.v@swiggy.in",
+        "phone": "+91 91234 56789"
+      }
+    },
+    {
+      "_id": "comp-5",
+      "name": "Amazon",
+      "website": "https://amazon.jobs",
+      "location": "Hyderabad / Bengaluru",
+      "industry": "Cloud & E-Commerce",
+      "careersUrl": "https://amazon.jobs",
+      "rating": 5,
+      "notes": "Global tech giant. Focus heavily on Leadership Principles and high scale system design.",
+      "hrContact": {
+        "name": "Amazon University Talent",
+        "email": "university-hiring@amazon.com",
+        "phone": ""
+      }
+    },
+    {
+      "_id": "comp-6",
+      "name": "Microsoft",
+      "website": "https://microsoft.com",
+      "location": "Hyderabad / Noida / Bengaluru",
+      "industry": "Enterprise Software & Cloud",
+      "careersUrl": "https://careers.microsoft.com",
+      "rating": 5,
+      "notes": "Great work-life balance, cutting-edge AI (Copilot) initiatives, and campus programs.",
+      "hrContact": {
+        "name": "Sneha Roy",
+        "email": "snehahr@microsoft.com",
+        "phone": ""
+      }
+    },
+    {
+      "_id": "comp-7",
+      "name": "Zomato",
+      "website": "https://www.zomato.com",
+      "location": "Gurgaon, Haryana",
+      "industry": "Food Delivery & Quick Commerce",
+      "careersUrl": "https://www.zomato.com/careers",
+      "rating": 4,
+      "notes": "Fast-moving consumer platform with Blinkit integration. High performance expectations.",
+      "hrContact": {
+        "name": "Rohan Gupta",
+        "email": "rohan.g@zomato.com",
+        "phone": ""
+      }
+    },
+    {
+      "_id": "comp-8",
+      "name": "Postman",
+      "website": "https://www.postman.com",
+      "location": "Bengaluru, Karnataka / Remote",
+      "industry": "Developer Tools & SaaS",
+      "careersUrl": "https://www.postman.com/company/careers",
+      "rating": 5,
+      "notes": "World leading API platform. High emphasis on developer experience and open web standards.",
+      "hrContact": {
+        "name": "Vikram Joshi",
+        "email": "vikram.j@postman.com",
+        "phone": ""
+      }
+    }
+  ],
+  "interviews": [
+    {
+      "_id": "int-1",
+      "jobId": "job-1",
+      "company": "Razorpay",
+      "role": "Frontend Engineer (React)",
+      "round": "Round 2: Frontend System Design & Architecture",
+      "date": "2026-12-02T05:46:12.720Z",
+      "time": "03:30 PM - 04:30 PM",
+      "type": "Google Meet",
+      "meetingLink": "https://meet.google.com/abc-defg-hij",
+      "interviewer": {
+        "name": "Siddharth Rao",
+        "role": "Lead Frontend Architect",
+        "email": "siddharth.r@razorpay.com"
+      },
+      "status": "Scheduled",
+      "prepNotes": "Review payment modal caching, state management with Zustand, Web Workers for checksum calculations, and Web Vitals optimization.",
+      "feedback": ""
+    },
+    {
+      "_id": "int-2",
+      "jobId": "job-4",
+      "company": "Swiggy",
+      "role": "Full Stack Web Developer Intern",
+      "round": "Final Round: Hiring Manager & Culture Fit",
+      "date": "2026-12-03T05:46:12.720Z",
+      "time": "11:00 AM - 12:00 PM",
+      "type": "MS Teams",
+      "meetingLink": "https://teams.microsoft.com/l/meetup-join/swiggy-intern-fit",
+      "interviewer": {
+        "name": "Pooja Verma & Gaurav Jain",
+        "role": "Engineering Manager & HR",
+        "email": "gaurav.j@swiggy.in"
+      },
+      "status": "Scheduled",
+      "prepNotes": "Discuss past capstone projects, handling API rate limits, and why quick commerce excites you.",
+      "feedback": ""
+    },
+    {
+      "_id": "int-3",
+      "jobId": "job-8",
+      "company": "Microsoft",
+      "role": "Software Engineer - New Grad",
+      "round": "Round 1: Data Structures & Algorithms",
+      "date": "2026-12-05T05:46:12.720Z",
+      "time": "02:00 PM - 03:00 PM",
+      "type": "MS Teams",
+      "meetingLink": "https://teams.microsoft.com/meet/ms-interview-loop",
+      "interviewer": {
+        "name": "Neha Saxena",
+        "role": "Senior Software Engineer (Azure Core)",
+        "email": "nehasax@microsoft.com"
+      },
+      "status": "Scheduled",
+      "prepNotes": "Focus on Trees, Dynamic Programming, and Graph Traversals (BFS/DFS). Write clean modular code.",
+      "feedback": ""
+    },
+    {
+      "_id": "int-4",
+      "jobId": "job-2",
+      "company": "CRED",
+      "role": "Graduate Software Engineer",
+      "round": "Founder & Culture Round",
+      "date": "2026-11-27T05:46:12.720Z",
+      "time": "05:00 PM - 05:45 PM",
+      "type": "Google Meet",
+      "meetingLink": "https://meet.google.com/cred-culture-interview",
+      "interviewer": {
+        "name": "Harshita S",
+        "role": "Head of People Operations",
+        "email": "harshita@cred.club"
+      },
+      "status": "Completed",
+      "prepNotes": "Be prepared with thoughts on financial transparency, customer trust, and personal side projects.",
+      "feedback": "Excellent conversation! Candidate demonstrated deep product curiosity. Offer letter rolled out."
+    }
+  ],
+  "resumes": [
+    {
+      "_id": "res-1",
+      "title": "Full Stack Node & React Resume",
+      "version": "v3.0",
+      "fileName": "FullStack_Node_React_v3.pdf",
+      "fileUrl": "/resumes/FullStack_Node_React_v3.pdf",
+      "targetRole": "Full Stack Developer / MERN Developer",
+      "skills": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "TypeScript",
+        "REST APIs",
+        "Git"
+      ],
+      "notes": "Tailored for MERN stack roles, fintech, and product startups. Highlights full-stack capstone projects.",
+      "isDefault": true
+    },
+    {
+      "_id": "res-2",
+      "title": "Frontend Specialist Resume",
+      "version": "v2.1",
+      "fileName": "React_Frontend_v2.pdf",
+      "fileUrl": "/resumes/React_Frontend_v2.pdf",
+      "targetRole": "Frontend Engineer / React Developer / UI Engineer",
+      "skills": [
+        "React",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "CSS Modules",
+        "Webpack/Vite",
+        "Figma to Code"
+      ],
+      "notes": "Emphasizes responsive design, animations, state management, and web performance.",
+      "isDefault": false
+    },
+    {
+      "_id": "res-3",
+      "title": "Fresher Campus Placement Resume",
+      "version": "v1.4",
+      "fileName": "Fresher_General_Resume.pdf",
+      "fileUrl": "/resumes/Fresher_General_Resume.pdf",
+      "targetRole": "Software Engineer / Graduate Trainee",
+      "skills": [
+        "Data Structures & Algorithms",
+        "C++",
+        "Java",
+        "Python",
+        "SQL / DBMS",
+        "OOPs",
+        "Computer Networks",
+        "Operating Systems"
+      ],
+      "notes": "Format preferred for TCS, Infosys, Wipro, and campus recruitment drives.",
+      "isDefault": false
+    }
+  ],
+  "reminders": [
+    {
+      "_id": "rem-1",
+      "title": "Interview Preparation: Razorpay System Design",
+      "company": "Razorpay",
+      "jobId": "job-1",
+      "type": "Interview",
+      "dueDate": "2026-12-02T05:46:12.720Z",
+      "priority": "High",
+      "isCompleted": false,
+      "notes": "Review React architectural patterns and prepare questions to ask the interviewer.",
+      "emailTemplate": ""
+    },
+    {
+      "_id": "rem-2",
+      "title": "Send Follow-up Email to Amazon Recruiter",
+      "company": "Amazon",
+      "jobId": "job-5",
+      "type": "Follow-up",
+      "dueDate": "2026-12-03T05:46:12.720Z",
+      "priority": "Medium",
+      "isCompleted": false,
+      "notes": "Application submitted 5 days ago. Send polite check-in to express strong enthusiasm.",
+      "emailTemplate": "Application Status Follow-up"
+    },
+    {
+      "_id": "rem-3",
+      "title": "Review and Respond to CRED Offer Letter",
+      "company": "CRED",
+      "jobId": "job-2",
+      "type": "Offer Decision",
+      "dueDate": "2026-12-04T05:46:12.720Z",
+      "priority": "High",
+      "isCompleted": false,
+      "notes": "Review benefits, ESOP vesting schedule, and confirm joining date.",
+      "emailTemplate": "Offer Acceptance / Clarification"
+    },
+    {
+      "_id": "rem-4",
+      "title": "Follow-up on Infosys Specialist Programmer Test",
+      "company": "Infosys",
+      "jobId": "job-3",
+      "type": "Follow-up",
+      "dueDate": "2026-12-05T05:46:12.720Z",
+      "priority": "Low",
+      "isCompleted": false,
+      "notes": "Check registered email and spam folder for InfyTQ assessment credentials.",
+      "emailTemplate": "Application Status Follow-up"
+    }
+  ],
+  "users": [
+    {
+      "_id": "user-1796104021486-36",
+      "name": "Test Student",
+      "email": "testuser9118@college.edu",
+      "passwordHash": "4b7514a6a6c2948c47369341b8ae4786:52fe79f407418b2486abc710b8922abc5cdbbb013335813c4609cdffd5e234af83aeb46ea2bfa3bec7aa280da650e52c32f27ce95a9830e440df53c1aa295321",
+      "role": "Student",
+      "targetRole": "MERN Stack Developer",
+      "institution": "NIT",
+      "createdAt": "2026-12-01T05:47:01.486Z",
+      "updatedAt": "2026-12-01T05:47:01.601Z"
+    },
+    {
+      "_id": "user-1796104221251-798",
+      "name": "Disha Mishra",
+      "email": "disham1807@gmail.com",
+      "passwordHash": "16f742178a06f4edf6e00b4584421701:e7a87ac51fb15b080a8cdbd688f3b0b5503d7d562a671d5f2d758faf890dee2fccf21e5c454ac86303e708b79b07b0a16345fda92b3027cff095532db374944c",
+      "role": "Fresher",
+      "targetRole": "Software Engineer",
+      "institution": "",
+      "createdAt": "2026-12-01T05:50:21.251Z",
+      "updatedAt": "2026-12-01T05:50:21.251Z"
+    },
+    {
+      "_id": "user-1796107762655-227",
+      "name": "Disha Mishra",
+      "email": "disha.mishra@gmail.com",
+      "passwordHash": "",
+      "authProvider": "google",
+      "avatarUrl": "",
+      "role": "Student",
+      "targetRole": "Software Engineer",
+      "institution": "",
+      "createdAt": "2026-12-01T06:49:22.655Z",
+      "updatedAt": "2026-12-01T06:49:22.655Z"
+    },
+    {
+      "_id": "user-1796107870880-601",
+      "name": "Disha Mishra",
+      "email": "mishradisha851@gmail.com",
+      "passwordHash": "",
+      "authProvider": "google",
+      "avatarUrl": "",
+      "role": "Student",
+      "targetRole": "Software Engineer",
+      "institution": "",
+      "createdAt": "2026-12-01T06:51:10.880Z",
+      "updatedAt": "2026-12-01T06:51:10.880Z"
+    }
+  ]
+}
